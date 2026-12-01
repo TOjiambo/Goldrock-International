@@ -2,22 +2,12 @@
 <html lang="en" dir="ltr" class="h-100" data-bs-theme="dark">
 
 <head>
+ <meta charset="utf-8">
+    <link rel="stylesheet" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/apos-frontend/releases/09083272114433986/default/public-bundle.css">
 
 
-    <meta charset="utf-8">
-
-
-
-
-
-
-
-
-    <link rel="stylesheet" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/apos-frontend/releases/044979610944024795/default/public-bundle.css">
-
-
-    <meta name="title" content="Book an Inverroche Experience | Tours, Tastings &amp; Gin Academy" />
-    <meta name="description" content="Book a visit to Inverroche for an unforgettable experience, including distillery tours, tastings, and the hands-on Gin Academy." />
+    <meta name="title" content="Book a Goldrock Experience | Tours, Tastings &amp; Coffee Academy" />
+    <meta name="description" content="Book a visit to Goldrock for an unforgettable experience, including distillery tours, tastings, and the hands-on Coffee Academy." />
     <meta name="google-site-verification" content="rivqRioOpcLTn76IzF4rLi4YtjDJSPafoUJegYDVgJ8" />
     <link rel="canonical" href="https://www.inverroche.com/visit-us" />
     <script src="./booking.js" defer></script>
@@ -46,7 +36,7 @@
     </script>
 
     <title>
-        Book an Inverroche Experience | Tours, Tastings &amp; Gin Academy
+        Book a Goldrock Experience | Tours, Tastings &amp; Coffee Academy
 
     </title>
 
@@ -123,73 +113,46 @@
                 display: none
             }
         }
+
+        /* Hide Didomi consent and preference widgets */
+#didomi-host,
+#didomi-popup,
+#didomi-notice,
+#didomi-notice-banner,
+#didomi-notice-agree-button,
+#didomi-preferences-popup,
+#didomi-preferences,
+.didomi-popup-container,
+.didomi-notice-banner,
+.didomi-components-button,
+.didomi-consent-popup,
+[class*="didomi"],
+[id*="didomi"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
     </style>
     <!--  End Layout styles  -->
 
-    <script nonce="iszinavp9c380aejzamio7uq">
-        (function() {
-            var nonce = document.currentScript.nonce;
-            var create = document.createElement;
-            document.createElement = function(tagName) {
-                var el = create.apply(this, arguments);
-                if (String(tagName).toLowerCase() === 'script') {
-                    // Frame URLs in order: this wrapper, then whoever called it
-                    var urls = (new Error().stack || '').match(/https?:\/\/[^\s()]+?(?=:\d+:\d+)/g) || [];
-                    if (/^https:\/\/www\.googletagmanager\.com\/gtm\.js(\?|$)/.test(urls[1] || '')) {
-                        el.nonce = nonce;
-                    }
-                }
-                return el;
-            };
-        })();
-    </script>
-    <!--  Google Tag Manager  -->
-    <script nonce="iszinavp9c380aejzamio7uq">
-        (function(w, d, s, l, i) {
-            w[l] = w[l] || [];
-            w[l].push({
-                'gtm.start': new Date().getTime(),
-                event: 'gtm.js'
-            });
-            var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s),
-                dl = l != 'dataLayer' ? '&l=' + l : '';
-            j.async = true;
-            j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-            var n = d.querySelector('[nonce]');
-            n && j.setAttribute('nonce', n.nonce || n.getAttribute('nonce'));
-            f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', "GTM-M2K9D27");
-    </script>
     <!--  End Google Tag Manager  -->
     <meta property="og:url" content="https://www.inverroche.com/visit-us" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Visit us" />
-    <link rel="apple-touch-icon" sizes="180x180" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/g8skf2wc597my6swlp0q3olv-favicon-96x96.180x180.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/g8skf2wc597my6swlp0q3olv-favicon-96x96.32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/g8skf2wc597my6swlp0q3olv-favicon-96x96.16x16.png" />
-    <link rel="manifest" href="/favicon/site.manifest" />
-    <link rel="mask-icon" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/sy1oodzetg89drjlrbqrs78u-favicon.ico" color="#000000" />
-    <link rel="shortcut icon" href="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eczotuz9vya9wbbey8xy5fa7-favicon.svg" />
+   <link rel="icon" href="https://www.goldrockinternational.com/wp-content/uploads/2019/06/cropped-droppedImage-32x32.png" sizes="32x32" />
+    <link rel="icon" href="https://www.goldrockinternational.com/wp-content/uploads/2019/06/cropped-droppedImage-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon-precomposed" href="https://www.goldrockinternational.com/wp-content/uploads/2019/06/cropped-droppedImage-180x180.png" />
+    <meta name="msapplication-TileImage" content="https://www.goldrockinternational.com/wp-content/uploads/2019/06/cropped-droppedImage-270x270.png" />
+    
     <meta name="msapplication-TileColor" content="#111111ff" />
     <meta name="msapplication-config" content="/favicon/browserconfig" />
     <meta name="theme-color" content="#111111ff" />
 
-
     <meta property="alt:theme" content="inverroche" />
-
-
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link id="bootstrap-icons-css" rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css' media="print" nonce="iszinavp9c380aejzamio7uq" />
-
-
-
-
-
-
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link id="bootstrap-icons-css" rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css' media="print" nonce="iszinavp9c380aejzamio7uq" />
 
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" crossorigin>
     <style>
@@ -198,17 +161,6 @@
             --bs-headings-font-family: 'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
         }
     </style>
-
-
-
-
-
-
-
-
-
-
-
 </head>
 
 <body class=" 
@@ -217,90 +169,82 @@ h-100 site-body apos-theme-dark
 " data-apos-level='1' data-apos='{"modules":{},"prefix":"https://www.inverroche.com","sitePrefix":"","shortName":"inverroche","locale":"en","csrfCookieName":"inverroche.csrf","tabId":"sszrpbtrlu5cxzklir37lx96","uploadsUrl":"https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com","assetBaseUrl":"https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/apos-frontend/releases/044979610944024795/default","scene":"public"}'>
 
 
-
-
-
-    <div id="apos-styles"></div>
-    <!--  Google Tag Manager (noscript)  -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M2K9D27" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!--  End Google Tag Manager (noscript)  -->
-
-
-
-
-
-
-
     <div data-apos-context-label></div>
     <div data-apos-refreshable>
-
-
-
-
-
-
-
-
-
-
-
-        <div class="preloader preloader--animate" id="preLoader" style="--preloader-background: #ffffff;">
-
-
-            <img class="preloader__logo " src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/esmla13xnsbo8mv65j9nqjfx-03-visit-us.full.gif" alt="Loading ... " width="200" height="200">
-
-        </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
+       
         <nav class="navbar navbar-expand-lg fixed-top transparent-menu" id="mainNav">
             <div class="container">
-                <a class="navbar--menu-toggle" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">MENU</a>
-                <div class="navbar--center-img">
-                    <a href="/" aria-label="inverroche">
-        <img src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/apos-frontend/releases/044979610944024795/default/modules/inverroche/asset/images/icon.svg" alt="Inverroche Logo" width="55" height="55">
-      </a>
-                </div>
+               <a href="../../index.html"
+   class="navbar--menu-toggle"
+   aria-label="Return to Goldrock homepage">
+   HOME
+</a>
+          <div class="navbar--center-img">
+    <a href="/" class="gr-logo" aria-label="Goldrock International">
+        <img src="../../goldrocklogofinal.png" alt="Goldrock International">
+    </a>
+</div>
+
+<style>
+    /* GOLDROCK LOGO */
+.gr-logo {
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 260px !important;
+    height: 100px !important;
+
+    flex: 0 0 260px;
+    padding: 8px 0;
+
+    overflow: visible;
+    position: relative;
+    z-index: 10;
+}
+
+.gr-logo img {
+    display: block !important;
+
+    width: 250px !important;
+    height: 90px !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: contain;
+    object-position: left center;
+}
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 110px;
+    gap: 30px;
+} 
+@media (max-width: 768px) {
+    .gr-logo {
+        width: 185px !important;
+        height: 75px !important;
+        flex-basis: 185px;
+    }
+
+    .gr-logo img {
+        width: 180px !important;
+        height: 70px !important;
+    }
+}
+
+</style>
+                
 
                 <div class="inverroche-navbar-btn navbar-btn">
                     <span>
-      <a href="/search" class="text-decoration-none">
-        
-  <i class="bi-search inverroche-navbar-btn--search-icon"></i>
-
-      </a>
+     
     </span>
-
-
-
-
-
-
-
-
-
-
-
                     <a href="https://www.inverroche.com/where-to-buy" class="text-decoration-none px-0 btn btn-link ">
 		
-
-		
-
-			WHERE TO BUY
-
-			
-
-		
+			HOW TO TOUR		
 	</a>
 
 
@@ -320,197 +264,11 @@ h-100 site-body apos-theme-dark
                         <div class="col-2">
                             <img src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/apos-frontend/releases/044979610944024795/default/modules/inverroche/asset/images/icon.svg" alt="Inverroche Logo" class="inverroche-offcanvas--logo mx-auto d-block" width="50" height="50">
                         </div>
-                        <div class="col-5 d-flex justify-content-end">
-
-                            <div class="inverroche-navbar-btn navbar-btn">
-                                <span>
-      <a href="/search" class="text-decoration-none">
-        
-  <i class="bi-search inverroche-navbar-btn--search-icon"></i>
-
-      </a>
-    </span>
-
-
-
-
-
-
-
-
-
-
-
-                                <a href="https://www.inverroche.com/where-to-buy" class="text-decoration-none px-0 btn btn-link ">
-		
-
-		
-
-			WHERE TO BUY
-
-			
-
-		
-	</a>
-
-
-                            </div>
-
-                        </div>
+                       
                     </div>
                 </div>
             </div>
-            <div class="offcanvas-body">
-                <div class="container">
-                    <div class="row position-relative">
-                        <div class="col-lg-6 inverroche-offcanvas--navigation-col">
-                            <ul class="navbar-nav ms-auto pe-lg-4 mt-5 mt-lg-0 nav-list">
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasdz4x47140zdr1tfljyokk9q9">
-
-
-
-
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/" title="" aria-label="">Home</a>
-
-
-
-
-
-
-
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/xm0bahxozj8p8vbclrjs9tea-00-home.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/xm0bahxozj8p8vbclrjs9tea-00-home.full.jpg 520w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/xm0bahxozj8p8vbclrjs9tea-00-home.full.jpg" alt="" width="520" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvaswqllwpne6j2ym6v0c68fpg6g">
-
-
-
-
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="/our-creations/amber" title="" aria-label="">Our Creations</a>
-
-
-
-
-
-
-
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gg7mo7ehgmbdsnox9fjw5ept-01-our-creations.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gg7mo7ehgmbdsnox9fjw5ept-01-our-creations.full.jpg 520w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gg7mo7ehgmbdsnox9fjw5ept-01-our-creations.full.jpg" alt="" width="520" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasjys9tqia18kp0qvclwneggt9">
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/cocktail-and-recipes" title="" aria-label="">Cocktails and Recipes</a>
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eusri8tom3xsg489qxs156kx-02-cocktails-and-recipes.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eusri8tom3xsg489qxs156kx-02-cocktails-and-recipes.full.jpg 518w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eusri8tom3xsg489qxs156kx-02-cocktails-and-recipes.full.jpg" alt="" width="518" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvaskuq741xmnxseh6unmk84ncpl">
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/our-story" title="" aria-label="">Our Story</a>
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/wzibbnqgywfspkys1p3qao0x-03-our-story.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/wzibbnqgywfspkys1p3qao0x-03-our-story.full.jpg 521w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/wzibbnqgywfspkys1p3qao0x-03-our-story.full.jpg" alt="" width="521" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasr50311d5yj01srh77mbfbih4">
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/sustainability" title="" aria-label="">Sustainability</a>
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/t9109ue1rsgbgaaqo68ieg0u-04-sustainability.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/t9109ue1rsgbgaaqo68ieg0u-04-sustainability.full.jpg 519w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/t9109ue1rsgbgaaqo68ieg0u-04-sustainability.full.jpg" alt="" width="519" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item active " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasoi5f8zwpc5zuotr22put5z6j">
-
-                                  <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between active" href="https://www.inverroche.com/visit-us" title="" aria-label="">Visit us</a>
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img active " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/pwyy3k43bc19kk1u5l9cc4do-05-visit-us.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/pwyy3k43bc19kk1u5l9cc4do-05-visit-us.full.jpg 520w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/pwyy3k43bc19kk1u5l9cc4do-05-visit-us.full.jpg" alt="" width="520" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasnovko1e8ai5oawttsdov4qnz">
-
-                                  <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/gin-academy" title="" aria-label="">Gin Academy</a>
-
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/zrfgas00kbkqghx3id18za54-07-gin-academy.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/zrfgas00kbkqghx3id18za54-07-gin-academy.full.jpg 520w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/zrfgas00kbkqghx3id18za54-07-gin-academy.full.jpg" alt="" width="520" height="604" />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasjtlyjzgsltd5u63b9uff4xt6">
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/blog" title="" aria-label="">Blog</a>
-
-
-
-
-
-
-
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kpxtlg89uee8q5cp70dnrw45-02-dji-20240609093238-0035-d-mov-00-00-00-21-still001.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kpxtlg89uee8q5cp70dnrw45-02-dji-20240609093238-0035-d-mov-00-00-00-21-still001.two-thirds.jpg 760w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kpxtlg89uee8q5cp70dnrw45-02-dji-20240609093238-0035-d-mov-00-00-00-21-still001.full.jpg 1140w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kpxtlg89uee8q5cp70dnrw45-02-dji-20240609093238-0035-d-mov-00-00-00-21-still001.full.jpg" alt="" width="1920" height="1013"
-                                    />
-
-
-
-                                </li>
-
-
-                                <li class="nav-item  " data-bs-toggle="offcanvas" data-bs-target="#secondaryOffcanvasfaep6eywkam457itiy6qhxyw">
-
-
-                                    <a class="link nav-link juniper-nav-link inverroche-nav-link w-100 d-flex align-items-center justify-content-between " href="https://www.inverroche.com/contact-us" title="" aria-label="">Contact Us</a>
-
-                                    <img loading="lazy" class="inverroche-offcanvas--img  " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gcep919ssdsms8ouhj8f22zj-08-cotact-us.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gcep919ssdsms8ouhj8f22zj-08-cotact-us.full.jpg 520w"
-                                        sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/gcep919ssdsms8ouhj8f22zj-08-cotact-us.full.jpg" alt="" width="520" height="610" />
-
-
-
-                                </li>
-
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+           
         </div>
         <a name="main"></a>
 
@@ -576,9 +334,12 @@ h-100 site-body apos-theme-dark
 
 
                                                                 <div data-rich-text class="inverroche-rich-text">
-                                                                    <h1 class="h1" style="text-align:center"><span style="color:rgb(255, 255, 255)">DISCOVER OUR</span><br><span style="color:rgb(255, 255, 255)">DISTILLERY</span></h1>
+                                                                    <h1 class="h1" style="text-align:center"><span style="color:rgb(255, 255, 255)">DISCOVER</span><br><span style="color:rgb(255, 255, 255)">GOLDROCK FACTORY TOURS </span></h1>
                                                                     <p class="p" style="text-align:center"></p>
-                                                                    <p class="p" style="text-align:center"><span>From immersive tastings to the art of distillation, explore a curated selection of experiences at our distillery in Stilbaai. Choose from guided tours, tutored or distinct gin tastings, indulgent liqueur pairings, or craft your own signature spirit at the Gin Academy. Each moment is thoughtfully designed to awaken the senses and share the story behind every bottle.</span></p>
+                                                                    <p class="p" style="text-align:center"><span>Explore the journey of coffee from farm to cup at Goldrock International with our guided Farm to Cup Experience. Discover coffee history, processing, grading and roasting, visit our coffee museum and farm, enjoy a tea tasting and finish with a live coffee brewing demonstration and tasting. Ideal for individuals, families and general visitors. Whether you are visiting individually, learning as a student or planning a private group experience, choose the tour that best suits you.
+
+                                                                    
+                                                                    </span></p>
                                                                 </div>
                                                             </div>
 
@@ -648,17 +409,9 @@ h-100 site-body apos-theme-dark
 
                                         <div class="col">
                                             <div class="inverroche-book-an-experience--card position-relative min-vh-75 d-flex flex-column justify-content-end overflow-hidden">
-
-
-
-
-                                                <figure class="figure w-100 ">
+                                               <figure class="figure w-100 ">
 
                                                     <div class="ratio min-vh-75">
-
-
-
-
 
 
                                                         <img loading="lazy" class="object-fit-cover " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/dhlxy3ij00vaeanm3a9dmyf0-06-ql3h7712.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/dhlxy3ij00vaeanm3a9dmyf0-06-ql3h7712.two-thirds.jpg 760w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/dhlxy3ij00vaeanm3a9dmyf0-06-ql3h7712.full.jpg 1140w"
@@ -675,14 +428,11 @@ h-100 site-body apos-theme-dark
 
                                                 </figure>
 
-
-
                                                 <div class="inverroche-book-an-experience--card-content position-relative d-md-flex justify-content-between container pb-4 pb-md-5 z-2">
                                                     <div class="col-lg-6">
-                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Guided Distillery Tours</h2>
+                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Student / Educational Tour </h2>
 
-                                                        <p class="m-0">A behind-the-scenes look at how our spirits are brought to life – from fynbos selection to copper pot stills – ending with a complimentary tasting. A complimentary tasting of our 3 gins, paired with
-                                                            our bespoke chocolates, is included in the guided tour.</p>
+                                                        <p class="m-0">A practical, guided learning experience for school, college and university groups. Students begin at the coffee farm, explore how coffee is grown, harvested and processed, and learn about grading, roasting and related coffee products. The tour concludes with a live brewing demonstration and tasting. Content is adapted to the students’ learning level.</p>
 
                                                     </div>
                                                     <div class="inverroche-content-block--buttons mt-5 col-lg-6 d-flex align-items-end justify-content-end flex-shrink-0">
@@ -700,17 +450,9 @@ h-100 site-body apos-theme-dark
                                         <div class="col">
                                             <div class="inverroche-book-an-experience--card position-relative min-vh-75 d-flex flex-column justify-content-end overflow-hidden">
 
-
-
-
                                                 <figure class="figure w-100 ">
 
                                                     <div class="ratio min-vh-75">
-
-
-
-
-
 
                                                         <img loading="lazy" class="object-fit-cover " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/px54sebng32l5klghkpf6hdv-liqueur-tasting.one-third.jpg 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/px54sebng32l5klghkpf6hdv-liqueur-tasting.two-thirds.jpg 760w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/px54sebng32l5klghkpf6hdv-liqueur-tasting.full.jpg 1140w"
                                                             sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/px54sebng32l5klghkpf6hdv-liqueur-tasting.full.jpg" alt="" width="1920" height="1281" />
@@ -719,21 +461,15 @@ h-100 site-body apos-theme-dark
 
                                                         <div class="display-block  " style=""></div>
 
-
-
                                                     </div>
-
 
                                                 </figure>
 
-
-
                                                 <div class="inverroche-book-an-experience--card-content position-relative d-md-flex justify-content-between container pb-4 pb-md-5 z-2">
                                                     <div class="col-lg-6">
-                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Tasting Experiences</h2>
+                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Private Group Tour </h2>
 
-                                                        <p class="m-0">Discover the world of Inverroche through a range of tasting experiences, from relaxed self-guided options to guided pairings with chocolate, and artisan cheeses. Whether exploring our gins, rums,
-                                                            or liqueurs, each experience is crafted to showcase the rich flavours and unique character of our spirits.</p>
+                                                        <p class="m-0">Planning a visit for your company, organisation, delegation or other private group? Our team can help coordinate a tailored factory tour based on your group’s interests and requirements. Private visits are arranged in advance and are subject to management approval and availability. </p>
 
                                                     </div>
                                                     <div class="inverroche-content-block--buttons mt-5 col-lg-6 d-flex align-items-end justify-content-end flex-shrink-0">
@@ -744,24 +480,16 @@ h-100 site-body apos-theme-dark
 </a>                                                 </div>
                                                     </div>
                                                 </div>
-
+ 
                                             </div>
                                         </div>
 
                                         <div class="col">
                                             <div class="inverroche-book-an-experience--card position-relative min-vh-75 d-flex flex-column justify-content-end overflow-hidden">
 
-
-
-
                                                 <figure class="figure w-100 ">
 
                                                     <div class="ratio min-vh-75">
-
-
-
-
-
 
                                                         <img loading="lazy" class="object-fit-cover " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kzl6fatms3wch7x7dkww7z94-gin-academy.one-third.webp 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kzl6fatms3wch7x7dkww7z94-gin-academy.two-thirds.webp 760w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kzl6fatms3wch7x7dkww7z94-gin-academy.full.webp 1140w"
                                                             sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kzl6fatms3wch7x7dkww7z94-gin-academy.full.webp" alt="" width="1440" height="760" />
@@ -773,17 +501,13 @@ h-100 site-body apos-theme-dark
 
 
                                                     </div>
-
-
                                                 </figure>
-
-
 
                                                 <div class="inverroche-book-an-experience--card-content position-relative d-md-flex justify-content-between container pb-4 pb-md-5 z-2">
                                                     <div class="col-lg-6">
-                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Gin Academy</h2>
+                                                        <h2 class="mt-4 fw-normal text-uppercase h4">Standard Factory Tour </h2>
 
-                                                        <p class="m-0">Step into the art of distillation. Under the guidance of our experts, create and bottle your own bespoke Inverroche gin. Includes a welcome drink, tastings, and light snacks.</p>
+                                                        <p class="m-0">Explore the world of coffee with our guided Farm to Cup Experience. Discover coffee history, processing, grading and roasting, visit our coffee museum and farm, enjoy a tea tasting and finish with a live coffee brewing demonstration and tasting. Ideal for individuals, families and general visitors.</p>
 
                                                     </div>
                                                     <div class="inverroche-content-block--buttons mt-5 col-lg-6 d-flex align-items-end justify-content-end flex-shrink-0">
@@ -799,42 +523,6 @@ h-100 site-body apos-theme-dark
                                             </div>
                                         </div>
 
-                                        <div class="col">
-                                            <div class="inverroche-book-an-experience--card position-relative min-vh-75 d-flex flex-column justify-content-end overflow-hidden">
-
-
-
-
-                                                <figure class="figure w-100 ">
-
-                                                    <div class="ratio min-vh-75">
-
-
-
-
-
-
-                                                        <img loading="lazy" class="object-fit-cover " srcset="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eg7382ph5c7hrgu3slagc9x1-inverroche-high-tea-landscape-1920x1080.one-third.webp 380w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eg7382ph5c7hrgu3slagc9x1-inverroche-high-tea-landscape-1920x1080.two-thirds.webp 760w, https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eg7382ph5c7hrgu3slagc9x1-inverroche-high-tea-landscape-1920x1080.full.webp 1140w"
-                                                            sizes="auto, 100vw" src="https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/eg7382ph5c7hrgu3slagc9x1-inverroche-high-tea-landscape-1920x1080.full.webp" alt="" width="1920" height="1080"
-                                                        />
-
-
-
-                                                        <div class="display-block  " style=""></div>
-
-
-
-                                                    </div>
-
-
-                                                </figure>
-
-
-
-
-                                            </div>
-                                        </div>
-
                                     </div>
 
                                 </section>
@@ -842,35 +530,23 @@ h-100 site-body apos-theme-dark
 
                         </div>
 
-
-
-
-
                     </div>
-
 
                 </div>
 
             </div>
-
-
-
-
 
                     <div class="row my-6 row-spacing-xl  mb-0 mx-0 g-0 justify-content-center  ">
 
 
                         <div class="col-md      nested-area mw-0  ">
 
-
                             <div class="apos-area">
-
 
                                 <div class="inverroche-image-container">
 
                                     <div class="swiper " data-inverroche-image-container-slider>
                                         <div class="swiper-wrapper">
-
 
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/vnjv74shq1ov2ptc8pft1xo5-01-dji-20240608082913-0005-d-mov-00-06-06-08-still001.full-desktop.jpg); 
@@ -878,10 +554,6 @@ h-100 site-body apos-theme-dark
       ">
 
                                                 <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color:#000000ff; opacity: .5;"></div>
-
-
-
-
                                                 <div class="container">
                                                     <div class="row align-items-lg-end pb-4 pb-lg-5">
 
@@ -919,22 +591,12 @@ h-100 site-body apos-theme-dark
                                                 </div>
                                             </div>
 
-
-
-
-
-
-
-
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/kpxtlg89uee8q5cp70dnrw45-02-dji-20240609093238-0035-d-mov-00-00-00-21-still001.full-desktop.jpg); 
           
       ">
 
                                                 <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color:#000000ff; opacity: .5;"></div>
-
-
-
 
                                                 <div class="container">
                                                     <div class="row align-items-lg-end pb-4 pb-lg-5">
@@ -972,14 +634,6 @@ h-100 site-body apos-theme-dark
                                                     </div>
                                                 </div>
                                             </div>
-
-
-
-
-
-
-
-
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/dnx2gkgkrt58iujjm7nmby6e-03-dji-20240609154237-0039-d-mov-00-02-52-21-still001.full-desktop.jpg); 
           
@@ -1026,13 +680,6 @@ h-100 site-body apos-theme-dark
                                                     </div>
                                                 </div>
                                             </div>
-
-
-
-
-
-
-
 
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/jh9dj31b3gynpf9p3thp137h-04-dji-20240609154843-0041-d-mov-00-04-00-03-still001.full-desktop.jpg); 
@@ -1081,13 +728,6 @@ h-100 site-body apos-theme-dark
                                                 </div>
                                             </div>
 
-
-
-
-
-
-
-
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/q2fhtpgogg21e1qemyjeklvh-05-dji-20240610075420-0068-d-mov-00-01-14-16-still001.full-desktop.jpg); 
           
@@ -1135,22 +775,12 @@ h-100 site-body apos-theme-dark
                                                 </div>
                                             </div>
 
-
-
-
-
-
-
-
                                             <div class="swiper-slide bg-img-cover position-relative d-flex align-items-lg-end pb-6 min-vh-100" style="
           background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/tr1298tvjfngco0fns970u8g-06-dji-20240610171143-0082-d-mov-00-00-00-00-still001.full-desktop.jpg); 
           
       ">
 
                                                 <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color:#000000ff; opacity: .5;"></div>
-
-
-
 
                                                 <div class="container">
                                                     <div class="row align-items-lg-end pb-4 pb-lg-5">
@@ -1196,12 +826,6 @@ h-100 site-body apos-theme-dark
                                             <div class="row">
                                                 <div class="col-12">
 
-
-
-
-
-
-
                                                     <div class="inverroche-slider--swiper-controls-container swiper-controls-container container swiper-controls-absolute  ">
 
 
@@ -1240,11 +864,6 @@ h-100 site-body apos-theme-dark
                 </div>
 
             </div>
-
-
-
-
-
            
                     </div>
 
@@ -1252,9 +871,6 @@ h-100 site-body apos-theme-dark
                 </div>
 
             </div>
-
-
-
 
             <div data-aos="fade-up" data-aos-offset="0" data-aos-delay="0" data-aos-duration="700" data-aos-easing="ease-in-sine" data-juniper-wrapper class="juniper-container my-4 my-md-7 widget-spacing-md py-0         position-relative bg-img-cover" style="background-image: url(https://apos-alt-inverroche-prod.s3.af-south-1.amazonaws.com/attachments/q2sjagg8t9fnqvl7dtgm5swy-header.full.webp);    ">
 
@@ -1266,22 +882,10 @@ h-100 site-body apos-theme-dark
 
                     <div class="row my-4 row-spacing-md mt-0 mb-0 mx-0 g-0 justify-content-center  ">
 
-
-
-
-
-
-
-
-
-
                         <div class="col-md      nested-area mw-0  ">
 
 
                             <div class="apos-area">
-
-
-
 
                                 <section class="testimonial text-align-center" data-testimonial-widget>
                                     <div class="swiper" data-testimonial-swiper>
@@ -1298,15 +902,7 @@ h-100 site-body apos-theme-dark
 
                                                         <figure class="figure  ">
 
-
-
-
-
-
                                                             <div class="display-block  " style=""></div>
-
-
-
 
                                                         </figure>
 
@@ -1586,7 +1182,802 @@ h-100 site-body apos-theme-dark
                 </div>
 
             </div>
-        </div>
+       
+
+
+        
+<footer class="gi-footer" id="site-footer">
+
+<style>
+.gi-footer {
+  --gi-red: #B51224;
+  --gi-white: #FFFFFF;
+  --gi-black: #171717;
+  --gi-grey: #777777;
+  --gi-line: rgba(255,255,255,.24);
+
+  font-family: 'Montserrat', sans-serif;
+  color: var(--gi-white);
+  background: var(--gi-red);
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+
+.gi-footer *,
+.gi-footer *::before,
+.gi-footer *::after {
+  box-sizing: border-box;
+}
+
+.gi-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* --------------------------------
+   01 — CINEMATIC CLOSING
+--------------------------------- */
+
+.gi-hero {
+  position: relative;
+  min-height: 700px;
+  display: flex;
+  align-items: flex-end;
+  padding: 95px 7% 90px;
+  isolation: isolate;
+  overflow: hidden;
+  background: #202020;
+}
+
+.gi-hero-image {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background:
+    url("images/goldrock-factory-footer.jpg")
+    center 50% / cover no-repeat;
+  transform: scale(1.035);
+  transition: transform 1.5s ease;
+}
+
+.gi-hero:hover .gi-hero-image {
+  transform: scale(1);
+}
+
+.gi-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(90,0,12,.88),
+      rgba(100,0,15,.54) 55%,
+      rgba(0,0,0,.35)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(20,0,0,.85),
+      transparent 75%
+    );
+}
+
+.gi-hero-content {
+  max-width: 1450px;
+  width: 100%;
+  margin: auto;
+}
+
+.gi-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 32px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+}
+
+.gi-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: white;
+}
+
+.gi-hero h2 {
+  max-width: 1050px;
+  margin: 0;
+  font-size: clamp(48px, 8vw, 115px);
+  font-weight: 500;
+  letter-spacing: -.075em;
+  line-height: .96;
+  text-transform: uppercase;
+}
+
+.gi-hero h2 span {
+  display: block;
+  font-weight: 300;
+  opacity: .78;
+}
+
+.gi-hero-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.gi-hero-bottom p {
+  max-width: 420px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.9;
+  color: rgba(255,255,255,.8);
+}
+
+.gi-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid white;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  transition: gap .3s ease;
+}
+
+.gi-cta span {
+  font-size: 21px;
+  font-weight: 300;
+}
+
+.gi-cta:hover {
+  gap: 39px;
+}
+
+/* --------------------------------
+   02 — SECTOR SHOWCASE
+--------------------------------- */
+
+.gi-sectors {
+  padding: 105px 7% 115px;
+  background: var(--gi-red);
+}
+
+.gi-sector-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 55px;
+}
+
+.gi-sector-heading small {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+
+.gi-sector-heading h3 {
+  margin: 16px 0 0;
+  font-size: clamp(34px, 4.5vw, 60px);
+  font-weight: 400;
+  letter-spacing: -.065em;
+  line-height: 1.06;
+}
+
+.gi-sector-heading p {
+  max-width: 300px;
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.9;
+  opacity: .78;
+}
+
+.gi-sector-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: stretch;
+}
+
+.gi-sector-list {
+  border-top: 1px solid var(--gi-line);
+}
+
+.gi-sector-link {
+  display: grid;
+  grid-template-columns: 40px 1fr 25px;
+  gap: 15px;
+  align-items: center;
+  min-height: 95px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--gi-line);
+  cursor: pointer;
+  transition: padding .3s ease;
+}
+
+.gi-sector-link:hover,
+.gi-sector-link.is-active,
+.gi-sector-link:focus-visible {
+  padding-left: 12px;
+}
+
+.gi-sector-link:focus-visible {
+  outline: 1px solid white;
+  outline-offset: 3px;
+}
+
+.gi-sector-index {
+  font-size: 10px;
+  opacity: .7;
+}
+
+.gi-sector-title {
+  font-size: clamp(14px, 1.5vw, 20px);
+  font-weight: 400;
+  letter-spacing: -.035em;
+  transition: opacity .3s ease;
+}
+
+.gi-sector-link:not(.is-active) .gi-sector-title {
+  opacity: .75;
+}
+
+.gi-sector-link:hover .gi-sector-title,
+.gi-sector-link.is-active .gi-sector-title {
+  opacity: 1;
+}
+
+.gi-sector-arrow {
+  font-size: 20px;
+  text-align: right;
+  transition: transform .3s ease;
+}
+
+.gi-sector-link:hover .gi-sector-arrow,
+.gi-sector-link.is-active .gi-sector-arrow {
+  transform: translate(4px,-4px);
+}
+
+.gi-sector-image {
+  position: relative;
+  min-height: 390px;
+  overflow: hidden;
+  background: #650817;
+}
+
+.gi-sector-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 1;
+  transition: opacity .4s ease, transform .8s ease;
+}
+
+.gi-sector-image:hover img {
+  transform: scale(1.04);
+}
+
+.gi-sector-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(0,0,0,.75),
+    transparent 65%
+  );
+}
+
+.gi-sector-caption {
+  position: absolute;
+  z-index: 2;
+  bottom: 25px;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.gi-sector-caption small {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 9px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+
+.gi-sector-caption strong {
+  font-size: 21px;
+  font-weight: 400;
+}
+
+/* --------------------------------
+   03 — NAVIGATION
+--------------------------------- */
+
+.gi-navigation {
+  padding: 78px 7% 85px;
+  background: var(--gi-white);
+  color: var(--gi-black);
+}
+
+.gi-nav-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 27px;
+  border-bottom: 1px solid rgba(0,0,0,.17);
+}
+
+.gi-nav-heading p {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.gi-nav-heading span {
+  color: var(--gi-red);
+}
+
+.gi-nav-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1.15fr;
+  gap: 40px;
+  padding-top: 43px;
+}
+
+.gi-nav-column h4 {
+  margin: 0 0 24px;
+  color: var(--gi-red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.gi-nav-column ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gi-nav-column a {
+  display: inline-block;
+  font-size: 12px;
+  line-height: 1.5;
+  transition: color .25s ease, transform .25s ease;
+}
+
+.gi-nav-column a:hover {
+  color: var(--gi-red);
+  transform: translateX(5px);
+}
+
+.gi-nav-contact p {
+  max-width: 240px;
+  margin: 0 0 17px;
+  color: #666;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.gi-nav-contact a {
+  color: var(--gi-red);
+  font-weight: 600;
+}
+
+/* --------------------------------
+   04 — BRAND SIGNATURE
+--------------------------------- */
+
+.gi-signature {
+  position: relative;
+  overflow: hidden;
+  padding: 70px 0 55px;
+  background: var(--gi-red);
+  text-align: center;
+}
+
+.gi-signature-label {
+  margin-bottom: 28px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  opacity: .8;
+}
+
+.gi-signature h2 {
+  margin: 0;
+  color: white;
+  font-size: clamp(48px, 12.6vw, 190px);
+  font-weight: 600;
+  letter-spacing: -.105em;
+  line-height: .85;
+  white-space: nowrap;
+}
+
+.gi-signature h2 span {
+  display: block;
+  margin-top: 17px;
+  font-size: clamp(16px, 3.2vw, 43px);
+  font-weight: 400;
+  letter-spacing: .22em;
+}
+
+.gi-signature-rule {
+  width: 86%;
+  height: 1px;
+  margin: 48px auto 0;
+  background: rgba(255,255,255,.3);
+}
+
+/* --------------------------------
+   05 — LEGAL STRIP
+--------------------------------- */
+
+.gi-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 23px 7%;
+  background: white;
+  color: #191919;
+}
+
+.gi-bottom p {
+  margin: 0;
+  color: #555;
+  font-size: 9px;
+  line-height: 1.8;
+}
+
+.gi-socials {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.gi-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  transition: transform .25s ease;
+}
+
+.gi-socials a:hover {
+  transform: translateY(-3px);
+}
+
+.gi-socials img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  filter: none;
+}
+
+.gi-back-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--gi-red);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+/* --------------------------------
+   RESPONSIVE
+--------------------------------- */
+
+@media (max-width: 900px) {
+  .gi-hero {
+    min-height: 600px;
+    padding: 80px 6%;
+  }
+
+  .gi-sectors,
+  .gi-navigation {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .gi-sector-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .gi-sector-image {
+    min-height: 350px;
+  }
+
+  .gi-nav-grid {
+    grid-template-columns: repeat(2,1fr);
+    row-gap: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .gi-hero {
+    min-height: 570px;
+    padding: 65px 6%;
+  }
+
+  .gi-hero h2 {
+    font-size: clamp(43px, 11vw, 65px);
+  }
+
+  .gi-hero-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .gi-sector-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gi-sector-heading h3 {
+    font-size: 38px;
+  }
+
+  .gi-sector-link {
+    grid-template-columns: 30px 1fr 20px;
+    min-height: 80px;
+    gap: 10px;
+  }
+
+  .gi-sector-title {
+    font-size: 13px;
+  }
+
+  .gi-sector-image {
+    min-height: 285px;
+  }
+
+  .gi-nav-grid {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 38px;
+  }
+
+  .gi-navigation {
+    padding-top: 58px;
+    padding-bottom: 60px;
+  }
+.gi-signature {
+  padding-top: 55px;
+  padding-bottom: 40px;
+}
+
+.gi-signature-label {
+  margin-bottom: 25px;
+}
+
+.gi-signature-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.gi-signature-logo img {
+  display: block;
+  width: min(75%, 850px);
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.gi-signature-rule {
+  margin-top: 35px;
+}
+
+  .gi-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px 6%;
+    gap: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gi-footer *,
+  .gi-footer *::before,
+  .gi-footer *::after {
+    transition: none !important;
+  }
+}
+</style>
+
+
+
+
+<!-- 03 / NAVIGATION -->
+
+<section class="gi-navigation">
+
+  <div class="gi-nav-heading">
+    <p>Goldrock <span>International</span></p>
+    <p>Explore · Discover · Connect</p>
+  </div>
+
+  <div class="gi-nav-grid">
+
+    <div class="gi-nav-column">
+      <h4>Discover</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#timeline">Our Heritage</a></li>
+        <li><a href="#businesses">Our Businesses</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+
+    <div class="gi-nav-column">
+      <h4>Experiences</h4>
+      <ul>
+        <li><a href="#factory-tour">Factory Tour</a></li>
+        <li><a href="#news">News &amp; Insights</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="gi-nav-column">
+      <h4>Our Businesses</h4>
+      <ul>
+        <li><a href="#businesses">Masai Coffee</a></li>
+        <li><a href="#businesses">Masai Tea</a></li>
+        <li><a href="#businesses">Kili Natural</a></li>
+        <li><a href="#businesses">Other Operations</a></li>
+      </ul>
+    </div>
+
+    <div class="gi-nav-column gi-nav-contact">
+      <h4>Connect With Us</h4>
+      <p>
+        Nairobi, Kenya
+      </p>
+      <p>
+        Business enquiries, partnerships
+        and general information.
+      </p>
+      <a href="#contact">Get in touch ↗</a>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- 04 / BRAND SIGNATURE -->
+
+<section class="gi-signature">
+
+  <div class="gi-signature-label">
+    A diverse portfolio. A shared vision.
+  </div>
+
+  <div class="gi-signature-logo">
+    <img src="../../goldrocklogofinal.png" alt="Goldrock International">
+  </div>
+
+  <div class="gi-signature-rule"></div>
+
+</section>
+
+
+<!-- 05 / LEGAL AND SOCIAL -->
+
+<div class="gi-bottom">
+
+  <p>
+    © <span class="gi-current-year"></span>
+    Goldrock International. All rights reserved.
+  </p>
+
+ 
+  <a href="#top" class="gi-back-top">
+    Back to top ↑
+  </a>
+
+</div>
+
+
+<script>
+(function () {
+
+  const footer = document.querySelector('.gi-footer');
+  if (!footer || footer.dataset.ready) return;
+
+  footer.dataset.ready = 'true';
+
+  // Current year
+  footer.querySelector('.gi-current-year').textContent =
+    new Date().getFullYear();
+
+  // Interactive sector image reveal
+  const links = footer.querySelectorAll('.gi-sector-link');
+  const image = footer.querySelector('.gi-sector-current-image');
+  const title = footer.querySelector('.gi-sector-current-title');
+  const number = footer.querySelector('.gi-sector-current-number');
+
+  function activateSector(link) {
+
+    links.forEach(item => item.classList.remove('is-active'));
+    link.classList.add('is-active');
+
+    const nextSrc = link.dataset.image;
+    const nextTitle = link.dataset.sector;
+    const nextNumber = link.dataset.number;
+
+    const preload = new Image();
+
+    preload.onload = function () {
+      image.style.opacity = '0';
+
+      window.setTimeout(() => {
+        image.src = nextSrc;
+        image.alt = 'Goldrock International - ' + nextTitle;
+        title.textContent = nextTitle;
+        number.textContent = nextNumber;
+        image.style.opacity = '1';
+      }, 250);
+    };
+
+    preload.onerror = function () {
+      console.warn('Sector image could not be loaded:', nextSrc);
+    };
+
+    preload.src = nextSrc;
+  }
+
+  links.forEach(link => {
+    link.addEventListener('mouseenter', () => activateSector(link));
+    link.addEventListener('focus', () => activateSector(link));
+    link.addEventListener('click', () => activateSector(link));
+  });
+
+})();
+</script>
+
+<style>
+.gi-sector-current-image {
+  transition: opacity .3s ease, transform .8s ease;
+}
+</style>
+
+
+
+</footer>
+
+ </div>
 
        
     <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
@@ -1631,15 +2022,6 @@ h-100 site-body apos-theme-dark
             });
         })();
     </script>
-
-
-
-
-
-
-
-
-
 
     <script nonce="iszinavp9c380aejzamio7uq">
         document.addEventListener('DOMContentLoaded', function() {
@@ -1691,6 +2073,29 @@ h-100 site-body apos-theme-dark
             }
         })();
     </script>
+
+    <script>
+(function () {
+    function hideDidomi() {
+        document.querySelectorAll(
+            '[id*="didomi"], [class*="didomi"]'
+        ).forEach(function (element) {
+            element.style.setProperty('display', 'none', 'important');
+            element.style.setProperty('visibility', 'hidden', 'important');
+            element.style.setProperty('pointer-events', 'none', 'important');
+        });
+    }
+
+    hideDidomi();
+
+    const observer = new MutationObserver(hideDidomi);
+
+    observer.observe(document.documentElement, {
+        childList: true,
+        subtree: true
+    });
+})();
+</script>
 </body>
 
 </html>
